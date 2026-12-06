@@ -1,0 +1,48 @@
+Project: P8 - Word Embeddings on a New Corpus
+Scope: Tier 1
+Experiment: English Baseline Reproduction
+Training date: 5 December 2026
+
+Original repository: https://github.com/tmikolov/word2vec
+Pinned commit: 20c129a
+License: Apache-2.0
+
+Corpus: text8
+Corpus source: https://mattmahoney.net/dc/text8.zip
+
+Architecture: CBOW
+Vector dimensions: 200
+Window size: 8
+Negative samples: 25
+Hierarchical softmax: 0
+Subsampling: 0.0001
+Threads: 2
+Iterations: 15
+Binary output: 1
+
+Training platform: Google Colab
+Training device: CPU
+Available CPU cores: 2
+Training RAM: 12 GiB
+
+Vocabulary size: 71291
+Training word count: 16718843
+Initial learning rate: 0.05
+Final learning rate: 0.000005
+Training duration (seconds): 4750
+Training duration: 1h 19min 10s
+
+Random initialization: Original implementation defaults
+Multithreaded training: Enabled
+Exact deterministic reproduction: Not guaranteed
+
+Original thread count: 20
+Modified thread count: 2
+Reason: Limited CPU resources in Google Colab
+
+Model file: english_baseline.bin
+SHA256: 1c8e04e6fe7648e66068888dcfb8f9a3eb616c5ad753963f47a4ea2e672fb329
+
+Note: Detailed software versions were recorded during
+evaluation on 6 December 2026 following a runtime reset.
+Training-day software versions were not separately recorded.

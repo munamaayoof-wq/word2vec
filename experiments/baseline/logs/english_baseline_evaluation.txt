@@ -1,0 +1,43 @@
+capital-common-countries:
+ACCURACY TOP1: 83.79 %  (424 / 506)
+Total accuracy: 83.79 %   Semantic accuracy: 83.79 %   Syntactic accuracy: -nan % 
+capital-world:
+ACCURACY TOP1: 60.33 %  (876 / 1452)
+Total accuracy: 66.39 %   Semantic accuracy: 66.39 %   Syntactic accuracy: -nan % 
+currency:
+ACCURACY TOP1: 23.88 %  (64 / 268)
+Total accuracy: 61.28 %   Semantic accuracy: 61.28 %   Syntactic accuracy: -nan % 
+city-in-state:
+ACCURACY TOP1: 45.32 %  (712 / 1571)
+Total accuracy: 54.67 %   Semantic accuracy: 54.67 %   Syntactic accuracy: -nan % 
+family:
+ACCURACY TOP1: 75.82 %  (232 / 306)
+Total accuracy: 56.25 %   Semantic accuracy: 56.25 %   Syntactic accuracy: -nan % 
+gram1-adjective-to-adverb:
+ACCURACY TOP1: 17.86 %  (135 / 756)
+Total accuracy: 50.28 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 17.86 % 
+gram2-opposite:
+ACCURACY TOP1: 24.18 %  (74 / 306)
+Total accuracy: 48.73 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 19.68 % 
+gram3-comparative:
+ACCURACY TOP1: 65.63 %  (827 / 1260)
+Total accuracy: 52.05 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 44.62 % 
+gram4-superlative:
+ACCURACY TOP1: 36.96 %  (187 / 506)
+Total accuracy: 50.95 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 43.25 % 
+gram5-present-participle:
+ACCURACY TOP1: 37.50 %  (372 / 992)
+Total accuracy: 49.26 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 41.75 % 
+gram6-nationality-adjective:
+ACCURACY TOP1: 84.25 %  (1155 / 1371)
+Total accuracy: 54.42 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 52.98 % 
+gram7-past-tense:
+ACCURACY TOP1: 40.84 %  (544 / 1332)
+Total accuracy: 52.72 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 50.50 % 
+gram8-plural:
+ACCURACY TOP1: 60.89 %  (604 / 992)
+Total accuracy: 53.42 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 51.87 % 
+gram9-plural-verbs:
+ACCURACY TOP1: 32.46 %  (211 / 650)
+Total accuracy: 52.31 %   Semantic accuracy: 56.25 %   Syntactic accuracy: 50.32 % 
+Questions seen / total: 12268 19544   62.77 % 

@@ -1,0 +1,43 @@
+Baseline Reference Accuracy Investigation
+
+Original repository:
+https://github.com/tmikolov/word2vec
+
+Pinned commit: 20c129a
+
+Original baseline script:
+demo-word-accuracy.sh
+
+The original script trains Word2Vec on the text8 corpus
+and evaluates analogy accuracy using questions-words.txt
+with a vocabulary limit of 30000.
+
+The repository search did not identify a numerical
+reference accuracy for this specific experiment.
+
+A reference accuracy of approximately 78% with 99.7%
+coverage was identified in demo-train-big-model-v1.sh.
+
+However, that experiment uses the One Billion Word
+Language Modeling Benchmark and a vocabulary limit
+of 400000. Therefore, it is not directly comparable
+with our text8 baseline.
+
+Our reproduced baseline results:
+
+Top 30000 vocabulary:
+Overall accuracy: 52.31%
+Coverage: 62.77%
+
+Full vocabulary:
+Overall accuracy: 43.17%
+Coverage: 91.21%
+
+Conclusion:
+The original training and evaluation procedures were
+reproduced, with the thread count reduced from 20 to 2
+due to available computational resources.
+
+A numerical match with the original text8 experiment
+could not be verified because no corresponding
+reference accuracy was identified in the repository.

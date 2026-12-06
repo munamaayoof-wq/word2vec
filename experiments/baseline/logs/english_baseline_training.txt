@@ -1,0 +1,37 @@
+Experiment: English Baseline Reproduction
+Training date: 5 December 2026
+Source commit: 20c129a
+
+Training command:
+./word2vec -train text8 -output vectors.bin -cbow 1 -size 200 -window 8 -negative 25 -hs 0 -sample 1e-4 -threads 2 -binary 1 -iter 15
+
+Recorded training output:
+
+Starting training using file text8
+Vocab size: 71291
+Words in train file: 16718843
+Alpha: 0.000005
+Progress: 100.01%
+Words/thread/sec: 38.68k
+
+CPU times:
+User: 22.6 s
+System: 2.95 s
+Total: 25.5 s
+
+Wall time: 1h 19min 10s
+Wall time in seconds: 4750
+
+Training device: CPU
+Available CPU cores: 2
+Total RAM: 12 GiB
+
+Saved model: english_baseline.bin
+
+SHA256:
+1c8e04e6fe7648e66068888dcfb8f9a3eb616c5ad753963f47a4ea2e672fb329
+
+Evidence note:
+This record was reconstructed from the original
+Google Colab training output. It is not an
+automatically captured raw training log.
