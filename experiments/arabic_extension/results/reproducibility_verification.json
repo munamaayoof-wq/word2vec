@@ -1,0 +1,30 @@
+{
+    "sampling": {
+        "verified_seed": 10,
+        "sampling_fraction": 0.3,
+        "exact_sample_match": true,
+        "sampled_articles": 13645,
+        "corpus_tokens": 4870715
+    },
+    "token_compatibility": {
+        "maximum_token_bytes": 48,
+        "unique_tokens_at_least_99_bytes": 0,
+        "occurrences_at_least_99_bytes": 0
+    },
+    "evaluation_consistency": {
+        "models_verified": 7,
+        "identical_similarity_entries": true,
+        "identical_analogy_entries": true,
+        "similarity_pairs": 283,
+        "analogy_questions": 1698
+    },
+    "error_analysis": {
+        "comparison": "E1 versus E7",
+        "evaluated_questions": 1698,
+        "both_correct": 30,
+        "both_incorrect": 1614,
+        "corrected_by_E7": 43,
+        "new_errors_in_E7": 11,
+        "net_improvement": 32
+    }
+}

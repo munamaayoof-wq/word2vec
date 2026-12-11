@@ -1,0 +1,13 @@
+{
+    "total_tokens": 4870715,
+    "unique_words": 220071,
+    "words_appearing_once": 98771,
+    "words_below_min_count": 156527,
+    "minimum_word_count": 5,
+    "expected_retained_vocabulary": 63544,
+    "vocabulary_retained_percentage": 28.87,
+    "retained_tokens": 4618930,
+    "excluded_tokens": 251785,
+    "token_coverage_percentage": 94.83,
+    "corpus_sha256": "9c98db6ed439fea853173125ae794617be68cb19227cee54e50fedd2fa533500"
+}

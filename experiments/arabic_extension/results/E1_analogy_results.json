@@ -1,0 +1,14 @@
+{
+    "experiment_id": "E1",
+    "benchmark": "Arabic analogy benchmark",
+    "evaluation_method": "3CosAdd",
+    "total_valid_questions": 7248,
+    "covered_questions": 1698,
+    "uncovered_questions": 5550,
+    "correct_predictions": 41,
+    "incorrect_predictions": 1657,
+    "coverage_percentage": 23.43,
+    "accuracy_percentage": 2.41,
+    "overall_success_rate_percentage": 0.57,
+    "evaluation_time_seconds": 1.12
+}

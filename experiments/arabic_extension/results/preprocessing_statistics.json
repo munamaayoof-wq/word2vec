@@ -1,0 +1,12 @@
+{
+    "original_articles": 45500,
+    "duplicates_removed": 15,
+    "short_articles_removed": 1,
+    "processed_articles": 45484,
+    "original_words": 16800366,
+    "processed_tokens": 16269697,
+    "average_tokens_per_article": 357.70154339987687,
+    "minimum_tokens": 7,
+    "maximum_tokens": 5377,
+    "token_reduction_percentage": 3.16
+}

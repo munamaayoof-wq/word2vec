@@ -1,0 +1,16 @@
+{
+    "cbow": 1,
+    "hs": 0,
+    "sample": 0.0001,
+    "iter": 5,
+    "min_count": 5,
+    "threads": 2,
+    "binary": 1,
+    "experiment_id": "E7",
+    "size": 100,
+    "window": 5,
+    "negative": 10,
+    "dataset": "SANAD",
+    "corpus_sha256": "9c98db6ed439fea853173125ae794617be68cb19227cee54e50fedd2fa533500",
+    "source_commit": "20c129af10659f7c50e86e3be406df663beff438"
+}

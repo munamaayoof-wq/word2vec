@@ -1,0 +1,5 @@
+{
+    "maximum_token_bytes": 48,
+    "unique_tokens_at_least_99_bytes": 0,
+    "occurrences_at_least_99_bytes": 0
+}

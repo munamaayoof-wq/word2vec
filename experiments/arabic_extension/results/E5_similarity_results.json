@@ -1,0 +1,9 @@
+{
+    "experiment_id": "E5",
+    "benchmark": "Arabic WordSim-353",
+    "total_valid_pairs": 352,
+    "covered_pairs": 283,
+    "coverage_percentage": 80.4,
+    "spearman_correlation": 0.35860141361111675,
+    "p_value": 5.172058249201011e-10
+}

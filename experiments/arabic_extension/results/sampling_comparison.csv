@@ -1,0 +1,8 @@
+label,Full Dataset,Sampled Dataset,Selected (%)
+Culture,6495,1948,29.99
+Finance,6499,1950,30.0
+Medical,6500,1950,30.0
+Politics,6499,1950,30.0
+Religion,6493,1948,30.0
+Sports,6498,1949,29.99
+Tech,6500,1950,30.0

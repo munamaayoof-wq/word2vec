@@ -1,0 +1,51 @@
+{
+    "baseline": "E1",
+    "design": "One-factor-at-a-time",
+    "fixed_parameters": {
+        "cbow": 1,
+        "hs": 0,
+        "sample": 0.0001,
+        "iter": 5,
+        "min_count": 5,
+        "threads": 2,
+        "binary": 1
+    },
+    "experiments": [
+        {
+            "experiment_id": "E2",
+            "size": 100,
+            "window": 2,
+            "negative": 5
+        },
+        {
+            "experiment_id": "E3",
+            "size": 100,
+            "window": 10,
+            "negative": 5
+        },
+        {
+            "experiment_id": "E4",
+            "size": 50,
+            "window": 5,
+            "negative": 5
+        },
+        {
+            "experiment_id": "E5",
+            "size": 200,
+            "window": 5,
+            "negative": 5
+        },
+        {
+            "experiment_id": "E6",
+            "size": 100,
+            "window": 5,
+            "negative": 2
+        },
+        {
+            "experiment_id": "E7",
+            "size": 100,
+            "window": 5,
+            "negative": 10
+        }
+    ]
+}

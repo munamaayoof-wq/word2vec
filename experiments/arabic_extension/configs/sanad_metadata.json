@@ -1,0 +1,11 @@
+{
+    "dataset": "Mouwiya/SANAD",
+    "revision": "f6b8a04a8ac3aae2b83ebd1dca9e2cead6bc435f",
+    "source": "https://huggingface.co/datasets/Mouwiya/SANAD",
+    "split": "train",
+    "articles": 45500,
+    "columns": [
+        "text",
+        "label"
+    ]
+}

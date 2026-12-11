@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+gensim
+matplotlib
+datasets
+huggingface_hub
+pyarrow
+nbconvert

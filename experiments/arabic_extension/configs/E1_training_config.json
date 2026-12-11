@@ -1,0 +1,19 @@
+{
+    "experiment_id": "E1",
+    "dataset": "SANAD",
+    "corpus_tokens": 4870715,
+    "expected_vocabulary_size": 63544,
+    "corpus_sha256": "9c98db6ed439fea853173125ae794617be68cb19227cee54e50fedd2fa533500",
+    "architecture": "CBOW",
+    "cbow": 1,
+    "size": 100,
+    "window": 5,
+    "negative": 5,
+    "hs": 0,
+    "sample": 0.0001,
+    "iter": 5,
+    "min_count": 5,
+    "threads": 2,
+    "binary": 1,
+    "source_commit": "20c129af10659f7c50e86e3be406df663beff438"
+}

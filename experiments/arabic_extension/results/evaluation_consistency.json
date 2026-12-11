@@ -1,0 +1,12 @@
+{
+    "experiments_verified": 7,
+    "identical_vocabulary_size": true,
+    "vocabulary_size": 63545,
+    "identical_similarity_entries": true,
+    "similarity_evaluated_pairs": 283,
+    "similarity_coverage_percentage": 80.4,
+    "identical_analogy_entries": true,
+    "analogy_evaluated_questions": 1698,
+    "analogy_coverage_percentage": 23.43,
+    "verification_status": "passed"
+}

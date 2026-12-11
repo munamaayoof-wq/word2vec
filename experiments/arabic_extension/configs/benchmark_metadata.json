@@ -1,0 +1,13 @@
+{
+    "word_similarity": {
+        "repository": "https://github.com/siabar/Multilingual_Wordpairs",
+        "commit": "c16e559f64d7c8447c415092ea66c25917b5b81c"
+    },
+    "word_analogy": {
+        "repository": "https://github.com/AzzahAllahim/ArabicWordEmbedding",
+        "commit": "0ee9b7e3486c7fcba04a6a7ec582a4a53a2579e9",
+        "original_file": "Analogy Test/questions-words.txt",
+        "total_questions": 11034,
+        "total_categories": 14
+    }
+}

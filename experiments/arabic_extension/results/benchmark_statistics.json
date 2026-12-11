@@ -1,0 +1,16 @@
+{
+    "similarity": {
+        "original_pairs": 353,
+        "valid_pairs": 352,
+        "invalid_pairs": 1,
+        "covered_pairs": 283,
+        "expected_coverage_percentage": 80.4
+    },
+    "analogy": {
+        "original_questions": 11034,
+        "valid_questions": 7248,
+        "invalid_questions": 3786,
+        "covered_questions": 1698,
+        "expected_coverage_percentage": 23.43
+    }
+}

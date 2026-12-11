@@ -1,0 +1,9 @@
+{
+    "comparison": "E1 versus E7",
+    "evaluated_questions": 1698,
+    "both_correct": 30,
+    "both_incorrect": 1614,
+    "corrected_by_E7": 43,
+    "new_errors_in_E7": 11,
+    "net_improvement": 32
+}

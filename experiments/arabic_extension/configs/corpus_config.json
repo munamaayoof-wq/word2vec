@@ -1,0 +1,15 @@
+{
+    "dataset": "Mouwiya/SANAD",
+    "sampling_method": "Stratified random sampling",
+    "sampling_fraction": 0.3,
+    "sampling_seed": 10,
+    "full_processed_articles": 45484,
+    "full_processed_tokens": 16269697,
+    "sampled_articles": 13645,
+    "sampled_tokens": 4870715,
+    "categories": 7,
+    "encoding": "UTF-8",
+    "corpus_file": "sanad_corpus.txt",
+    "corpus_size_bytes": 51974073,
+    "corpus_sha256": "9c98db6ed439fea853173125ae794617be68cb19227cee54e50fedd2fa533500"
+}

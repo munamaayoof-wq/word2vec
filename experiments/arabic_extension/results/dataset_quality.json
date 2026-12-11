@@ -1,0 +1,13 @@
+{
+    "original_articles": 45500,
+    "missing_text": 0,
+    "missing_labels": 0,
+    "empty_articles": 0,
+    "duplicate_articles": 15,
+    "raw_word_count": 16800366,
+    "average_article_length": 369.23881318681316,
+    "median_article_length": 258.0,
+    "minimum_article_length": 2,
+    "maximum_article_length": 5786,
+    "articles_after_deduplication": 45485
+}

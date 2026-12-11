@@ -1,0 +1,21 @@
+# Datasets and trained models
+data/
+models/
+*.bin
+*.parquet
+*.tmp
+
+# Benchmark-level results
+*_predictions.csv
+*_error_analysis.csv
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+credentials.json
+token.txt

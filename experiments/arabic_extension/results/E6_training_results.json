@@ -1,0 +1,9 @@
+{
+    "experiment_id": "E6",
+    "status": "completed",
+    "training_time_seconds": 40.12,
+    "actual_vocabulary_size": 63545,
+    "vector_dimensions": 100,
+    "model_size_bytes": 26294650,
+    "model_sha256": "42e058be4562caa526b7b26eb2aaa2172c3a2694a6d7ea8df7f19c248fbc76a9"
+}
